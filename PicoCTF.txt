@@ -1,0 +1,15 @@
+FLAGS TO PICOCTF WEB EXPLOITATION CHALLENGES
+
+THESE CHALLENGES ARE DONE BY ME PERSONALLY SO YOU WANT BE ABLE TO FIND ALL THE 
+FLAGS
+
+- Cookie Monster Secret Recipe - picoCTF{c00k1e_m0nster_l0ves_c00kies_78B4C390}
+- Solved by 34,218
+
+- WebDecode - picoCTF{web_succ3ssfully_d3c0ded_02cdcb59}
+- Solved by 78,972
+
+- SQLiLite - picoCTF{L00k5_l1k3_y0u_solv3d_it_9b0a4e21}
+- Solved by 29,991
+
+I will add more as soon as possible, currently having 23 solved challenges.
